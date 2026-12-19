@@ -63,3 +63,71 @@ By default, static hosting keeps all mutations safely in `localStorage` (`virat_
 
 - No web app can listen continuously when the browser tab is backgrounded, the screen is locked, or the OS revokes microphone access.
 - Available `speechSynthesis` male/female voices depend on the operating system (Windows Edge Neural voices like Prabhat/Madhur/Manohar provide the best EN/HI/MR support). When only a female voice exists, Virat AI lowers pitch to `0.84` as a fallback.
+
+
+Live Demo & Supported Commands
+
+Live HTTPS URL: https://virat-ai-governance-assistant.onrender.com
+How to use: Open in Chrome, Edge, or Brave, tap the orb once to allow microphone access, and speak or type in English (en-IN), Hindi (hi-IN), or Marathi (mr-IN).
+
+Navigation & Screens
+- Show me the dashboard.
+- Go to tasks / Show parent tasks
+- Open file movement
+- Show letters and GRs / Extract the latest GR
+- Open meetings and ATR
+- Show field inspections
+- Open schemes and budgets
+- Show recurring cycles
+- Open transfers
+- Show alerts
+- Open org and helplines
+- Show audit trail / What changed
+- Go home / Voice assistant
+
+Tasks, Filters & Queries
+- Show me all overdue tasks. / Show overdue tasks in Education.
+- How many tasks are pending?
+- Show completed tasks.
+- Show tasks awaiting verification.
+- Show blocked tasks.
+- Who has maximum pendency?
+- What is the pilot KPI? / On-time rate / AI accuracy / Acknowledgement rate
+- Acknowledge task 1 / Verify task 1 / Escalate task 1
+
+Directory, Hierarchy & Projects
+- Show all employees in the Education Department.
+- Tell me the details of the Assistant Project Officer.
+- Who reports to the Project Officer?
+- Who reports to the Assistant Project Officer?
+- Show all active projects.
+- Track the Ashram School construction project.
+- Track file 1
+
+Multi-Turn Task Creation & Draft Edits
+- Assign a new task.
+- Assign a task to Amit Patil to verify hostel solar lighting by tomorrow.
+- Prepare quarterly report due next week.
+- Yes / Confirm / No / Cancel
+- Change the deadline to next week. / Make it critical. / Assign to Sunita Deshmukh.
+
+Briefings, Approvals, ATR Batching & Transfers
+- Give me today's office briefing. / Daily briefing / Weekly review
+- Show department bottlenecks.
+- Next approval -> Approve / Hold
+- Remind Amit Patil
+- Escalate all overdue / Escalate overdue Education
+- Transfer open tasks from Amit Patil to Sunita Deshmukh
+- Meeting minutes: Engineering to inspect road work in 3 days; Accounts to submit UC tomorrow. -> Approve all / Cancel draft
+- Undo last action
+
+Voice, Language, RBAC & Utilities
+- Stop / Quiet / Repeat / Close / Scroll down / Go to top
+- Switch to Hindi / Switch to Marathi / Switch to English
+- Speaker safe mode / Headset barge-in mode
+- Switch role to Project Officer / Switch role to APO / Switch role to Dept Head / Switch role to Employee
+- Set a timer for 2 minutes
+- Add a note: Check EMRS hostel register / Read my notes
+- What time is it? / What is today's date?
+- Emergency helpline / Tell me about PM-JANMAN
+- Prepare review sheet / Sync status / Sync now / Export CSV / Backup JSON / Print
